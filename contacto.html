@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diseño Multimedia | Contacto</title>
+  <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+  <header>
+    <div class="contenedor">
+      <div id="marca">
+        <h1><a href="index.html">Diseño <span>Multimedia</span></a></h1>
+      </div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="nosotros.html">Nosotros</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li class="actual"><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section id="boletin">
+    <div class="contenedor">
+      <h2>Subscríbete a nuestro boletín</h2>
+      <form action="#" method="post">
+        <input type="email" name="email" placeholder="Ingrese el Email..." required>
+        <button type="submit" class="boton1">Subscribirse</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="main">
+    <div class="contenedor">
+      <article id="main-col">
+        <h1>Contacto</h1>
+        <form action="#" method="post" class="formulario-contacto">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ingresa tu nombre" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="Ingresa tu email" required>
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Teléfono</label>
+            <input type="tel" id="telefono" name="telefono" placeholder="Ingresa tu teléfono">
+          </div>
+
+          <div class="campo">
+            <label for="celular">Celular</label>
+            <input type="tel" id="celular" name="celular" placeholder="Ingresa tu celular">
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+          </div>
+
+          <button type="submit" class="boton1 boton-enviar">Enviar</button>
+        </form>
+      </article>
+
+      <aside id="sidebar">
+        <div class="oscuro">
+          <h3>Que hacemos</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec varius auctor lacus nec feugiat. Phasellus sit amet ex ipsum. Praesent pharetra tincidunt tempor. Etiam velit eros, dapibus eget porta in, lacinia et magna</p>
+        </div>
+
+        <img src="images/mapaGoogle.png" alt="Mapa de ubicación" class="imagen-mapa">
+      </aside>
+    </div>
+  </section>
+
+  <footer>
+    <p>Graphel Desarrollo Web, Copyright &copy; 2017</p>
+  </footer>
+</body>
+</html>
